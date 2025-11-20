@@ -1,0 +1,11 @@
+torch>=1.12
+numpy
+pandas
+scikit-learn
+matplotlib
+prophet
+xgboost
+optuna
+joblib
+seaborn
+jupyter
